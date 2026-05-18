@@ -1,0 +1,22 @@
+name: kcPython
+
+on:
+  schedule:
+    - cron: '0 18 * * *'
+  workflow_dispatch:      # Also allows manual trigger
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Run Python Script
+        run: python accessApp.py
