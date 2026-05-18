@@ -136,6 +136,6 @@ def send_mock_email():
         print(f"✖ Failed to send email: {e}")
 
 if __name__ == "__main__":
-    for _ in range(40):  # Send 40 mock emails
+    for _ in range(1):  # Send 40 mock emails
         send_mock_email() 
         time.sleep(1)
