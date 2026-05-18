@@ -17,7 +17,7 @@ SMTP_PORT = 587
 SMTP_USERNAME = 'kristian.kc.0@gmail.com'  # Your Gmail address
 SMTP_PASSWORD = 'tlpi lsrw butr euao'  # Store securely
 
-TO_EMAIL = 'ventas@kctechcompany.zohodesk.com'  # Your Zoho Desk email address
+TO_EMAIL = 'admin@onecloudconsultants.online'  # Your Zoho Desk email address
 # Mail to test
 #'ventas@kctechcompany.zohodesk.com'
 # ventas@kctechcompany.zohodesk.com
